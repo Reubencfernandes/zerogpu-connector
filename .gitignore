@@ -1,0 +1,33 @@
+# Python environments, caches and builds
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+
+# Node dependencies and local exports
+node_modules/
+.next/
+/out/
+/next-demo/out/
+# space-demo/out is the prebuilt frontend required by space-demo/app.py.
+
+# Local settings, credentials, model weights and logs
+.env*
+!.env.example
+*.pem
+*.key
+*.log
+.cache/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+.DS_Store
+Thumbs.db

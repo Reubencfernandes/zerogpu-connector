@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zerogpu-connector"
+version = "0.1.0.dev0"
+description = "Static frontend adapter for Gradio ZeroGPU Spaces"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.115,<1"]
+readme = "README.md"
+
+[project.optional-dependencies]
+test = ["httpx>=0.27,<1"]
+
+[tool.setuptools]
+py-modules = ["zerogpu_connector"]

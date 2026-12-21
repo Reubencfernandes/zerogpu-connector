@@ -1,0 +1,16 @@
+{
+    "name": "zerogpu-connector-client",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "exports": "./space-client.mjs",
+    "files": [
+        "space-client.mjs"
+    ],
+    "scripts": {
+        "test": "node --test test_space_client.mjs"
+    },
+    "devDependencies": {
+        "@gradio/client": "2.9.0"
+    }
+}
